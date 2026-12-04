@@ -1,0 +1,13 @@
+<h1>Connexion salarié</h1>
+
+{% if erreur %}
+  <p>{{ erreur }}</p>
+{% endif %}
+
+<form method="post" action="{{ url_for('connexion') }}">
+  <label>Identifiant <input name="identifiant" autocomplete="username" required></label>
+  <label>Mot de passe
+    <input type="password" name="mot_de_passe" autocomplete="current-password" required>
+  </label>
+  <button type="submit">Se connecter</button>
+</form>

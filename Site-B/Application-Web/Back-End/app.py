@@ -17,3 +17,7 @@ def tickets():
 @app.route("/machine_virtuelle")
 def machine_virtuelle():
     return render_template("machine_virtuelle.html")
+
+@app.route("/connection")
+def connection():
+    return render_template("connection.html")
